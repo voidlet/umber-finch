@@ -1,0 +1,1120 @@
+[
+  {
+    "op": 0,
+    "mnem": "BAND",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 14,
+    "occurrences_19.39161.4": 14
+  },
+  {
+    "op": 1,
+    "mnem": "TO_ARRAY",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 41,
+    "occurrences_19.39161.4": 41
+  },
+  {
+    "op": 2,
+    "mnem": "INDEX_GET",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 308,
+    "occurrences_19.39161.4": 308
+  },
+  {
+    "op": 3,
+    "mnem": "GT",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 8,
+    "occurrences_19.39161.4": 8
+  },
+  {
+    "op": 4,
+    "mnem": "INDEX_SET",
+    "nb": 0,
+    "kind": "call",
+    "fields": [],
+    "occurrences_20.3155.1": 25,
+    "occurrences_19.39161.4": 25
+  },
+  {
+    "op": 5,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 6,
+    "mnem": "POP",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 282,
+    "occurrences_19.39161.4": 282
+  },
+  {
+    "op": 7,
+    "mnem": "SHR",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 4,
+    "occurrences_19.39161.4": 4
+  },
+  {
+    "op": 8,
+    "mnem": "CALL",
+    "nb": 1,
+    "kind": "call",
+    "fields": [
+      [
+        1,
+        "le",
+        118
+      ]
+    ],
+    "occurrences_20.3155.1": 4,
+    "occurrences_19.39161.4": 4
+  },
+  {
+    "op": 9,
+    "mnem": "TYPEOF",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 5,
+    "occurrences_19.39161.4": 5
+  },
+  {
+    "op": 10,
+    "mnem": "PUSH_STR",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "le",
+        10614
+      ]
+    ],
+    "occurrences_20.3155.1": 454,
+    "occurrences_19.39161.4": 454
+  },
+  {
+    "op": 11,
+    "mnem": "GET_GLOBAL",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "le",
+        59691
+      ]
+    ],
+    "occurrences_20.3155.1": 1336,
+    "occurrences_19.39161.4": 1336
+  },
+  {
+    "op": 12,
+    "mnem": "PUSH_STR",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "be",
+        44729
+      ]
+    ],
+    "occurrences_20.3155.1": 1147,
+    "occurrences_19.39161.4": 1141
+  },
+  {
+    "op": 13,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 14,
+    "mnem": "PUSH_FALSE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 27,
+    "occurrences_19.39161.4": 27
+  },
+  {
+    "op": 15,
+    "mnem": "SPREAD_OBJ",
+    "nb": 0,
+    "kind": "call",
+    "fields": [],
+    "occurrences_20.3155.1": 15,
+    "occurrences_19.39161.4": 15
+  },
+  {
+    "op": 16,
+    "mnem": "EQ",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 114,
+    "occurrences_19.39161.4": 114
+  },
+  {
+    "op": 17,
+    "mnem": "PUSH_FUNC",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        215
+      ]
+    ],
+    "occurrences_20.3155.1": 28,
+    "occurrences_19.39161.4": 28
+  },
+  {
+    "op": 18,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 19,
+    "mnem": "JMP_IF_NOT_UNDEF",
+    "nb": 2,
+    "kind": "jcc",
+    "fields": [
+      [
+        2,
+        "le",
+        57666
+      ]
+    ],
+    "occurrences_20.3155.1": 13,
+    "occurrences_19.39161.4": 13
+  },
+  {
+    "op": 20,
+    "mnem": "BUILD_ARRAY",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        215
+      ]
+    ],
+    "occurrences_20.3155.1": 331,
+    "occurrences_19.39161.4": 325
+  },
+  {
+    "op": 21,
+    "mnem": "TO_NUM",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 19,
+    "occurrences_19.39161.4": 19
+  },
+  {
+    "op": 22,
+    "mnem": "ENV_ALLOC_22",
+    "nb": 3,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        213
+      ],
+      [
+        1,
+        "le",
+        213
+      ],
+      [
+        1,
+        "le",
+        213
+      ]
+    ],
+    "occurrences_20.3155.1": 34,
+    "occurrences_19.39161.4": 34
+  },
+  {
+    "op": 23,
+    "mnem": "MUL",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 24,
+    "occurrences_19.39161.4": 24
+  },
+  {
+    "op": 24,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 25,
+    "mnem": "CALL",
+    "nb": 1,
+    "kind": "call",
+    "fields": [
+      [
+        1,
+        "le",
+        48
+      ]
+    ],
+    "occurrences_20.3155.1": 1282,
+    "occurrences_19.39161.4": 1282
+  },
+  {
+    "op": 26,
+    "mnem": "FOR_ITER",
+    "nb": 4,
+    "kind": "jcc",
+    "fields": [
+      [
+        1,
+        "le",
+        14
+      ],
+      [
+        1,
+        "le",
+        14
+      ],
+      [
+        2,
+        "be",
+        9230
+      ]
+    ],
+    "occurrences_20.3155.1": 13,
+    "occurrences_19.39161.4": 13
+  },
+  {
+    "op": 27,
+    "mnem": "LE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 6,
+    "occurrences_19.39161.4": 6
+  },
+  {
+    "op": 28,
+    "mnem": "NEW",
+    "nb": 1,
+    "kind": "call",
+    "fields": [
+      [
+        1,
+        "le",
+        218
+      ]
+    ],
+    "occurrences_20.3155.1": 9,
+    "occurrences_19.39161.4": 9
+  },
+  {
+    "op": 29,
+    "mnem": "JMP",
+    "nb": 2,
+    "kind": "jmp",
+    "fields": [
+      [
+        2,
+        "le",
+        43295
+      ]
+    ],
+    "occurrences_20.3155.1": 182,
+    "occurrences_19.39161.4": 182
+  },
+  {
+    "op": 30,
+    "mnem": "NEG",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 4,
+    "occurrences_19.39161.4": 4
+  },
+  {
+    "op": 31,
+    "mnem": "PUSH_NULL",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 2,
+    "occurrences_19.39161.4": 2
+  },
+  {
+    "op": 32,
+    "mnem": "MOD",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 2,
+    "occurrences_19.39161.4": 2
+  },
+  {
+    "op": 33,
+    "mnem": "ARRAY_PUSH",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 14,
+    "occurrences_19.39161.4": 14
+  },
+  {
+    "op": 34,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 35,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 36,
+    "mnem": "NEW_ARRAY_EMPTY",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        118
+      ]
+    ],
+    "occurrences_20.3155.1": 89,
+    "occurrences_19.39161.4": 89
+  },
+  {
+    "op": 37,
+    "mnem": "UPVALUE_SET",
+    "nb": 3,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        141
+      ],
+      [
+        1,
+        "le",
+        141
+      ],
+      [
+        1,
+        "le",
+        141
+      ]
+    ],
+    "occurrences_20.3155.1": 174,
+    "occurrences_19.39161.4": 174
+  },
+  {
+    "op": 38,
+    "mnem": "PUSH_NULL",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 39,
+    "mnem": "DUP2",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 1,
+    "occurrences_19.39161.4": 1
+  },
+  {
+    "op": 40,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 41,
+    "mnem": "PUSH_UNDEF",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 62,
+    "occurrences_19.39161.4": 62
+  },
+  {
+    "op": 42,
+    "mnem": "SWAP",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 3,
+    "occurrences_19.39161.4": 3
+  },
+  {
+    "op": 43,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 44,
+    "mnem": "PUSH_TRUE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 163,
+    "occurrences_19.39161.4": 157
+  },
+  {
+    "op": 45,
+    "mnem": "CALL_BUILTIN",
+    "nb": 2,
+    "kind": "call",
+    "fields": [
+      [
+        1,
+        "le",
+        183
+      ],
+      [
+        1,
+        "le",
+        183
+      ]
+    ],
+    "occurrences_20.3155.1": 69,
+    "occurrences_19.39161.4": 69
+  },
+  {
+    "op": 46,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 47,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 48,
+    "mnem": "UPVALUE_GET",
+    "nb": 3,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        126
+      ],
+      [
+        1,
+        "le",
+        126
+      ],
+      [
+        1,
+        "le",
+        126
+      ]
+    ],
+    "occurrences_20.3155.1": 682,
+    "occurrences_19.39161.4": 682
+  },
+  {
+    "op": 49,
+    "mnem": "NOT",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 72,
+    "occurrences_19.39161.4": 72
+  },
+  {
+    "op": 50,
+    "mnem": "ARRAY_SPREAD_PUSH",
+    "nb": 0,
+    "kind": "call",
+    "fields": [],
+    "occurrences_20.3155.1": 13,
+    "occurrences_19.39161.4": 13
+  },
+  {
+    "op": 51,
+    "mnem": "ADD",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 394,
+    "occurrences_19.39161.4": 394
+  },
+  {
+    "op": 52,
+    "mnem": "SUB",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 35,
+    "occurrences_19.39161.4": 35
+  },
+  {
+    "op": 53,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 54,
+    "mnem": "GET_LOCAL",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        142
+      ]
+    ],
+    "occurrences_20.3155.1": 1202,
+    "occurrences_19.39161.4": 1202
+  },
+  {
+    "op": 55,
+    "mnem": "USHR",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 5,
+    "occurrences_19.39161.4": 5
+  },
+  {
+    "op": 56,
+    "mnem": "GE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 4,
+    "occurrences_19.39161.4": 4
+  },
+  {
+    "op": 57,
+    "mnem": "PUSH_I16",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "be",
+        5031
+      ]
+    ],
+    "occurrences_20.3155.1": 340,
+    "occurrences_19.39161.4": 340
+  },
+  {
+    "op": 58,
+    "mnem": "SET_INDEX_KEY",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 277,
+    "occurrences_19.39161.4": 277
+  },
+  {
+    "op": 59,
+    "mnem": "PUSH_F64",
+    "nb": 8,
+    "kind": "next",
+    "fields": [
+      [
+        8,
+        "f64",
+        213
+      ]
+    ],
+    "occurrences_20.3155.1": 47,
+    "occurrences_19.39161.4": 47
+  },
+  {
+    "op": 60,
+    "mnem": "GET_PROP",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "le",
+        43261
+      ]
+    ],
+    "occurrences_20.3155.1": 248,
+    "occurrences_19.39161.4": 248
+  },
+  {
+    "op": 61,
+    "mnem": "DIV",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 23,
+    "occurrences_19.39161.4": 23
+  },
+  {
+    "op": 62,
+    "mnem": "SET_PROP",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "be",
+        58296
+      ]
+    ],
+    "occurrences_20.3155.1": 286,
+    "occurrences_19.39161.4": 286
+  },
+  {
+    "op": 63,
+    "mnem": "JMP_IF_TRUE",
+    "nb": 2,
+    "kind": "jcc",
+    "fields": [
+      [
+        2,
+        "le",
+        53731
+      ]
+    ],
+    "occurrences_20.3155.1": 28,
+    "occurrences_19.39161.4": 28
+  },
+  {
+    "op": 64,
+    "mnem": "DUP",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 201,
+    "occurrences_19.39161.4": 201
+  },
+  {
+    "op": 65,
+    "mnem": "BXOR",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 3,
+    "occurrences_19.39161.4": 3
+  },
+  {
+    "op": 66,
+    "mnem": "PUSH_FALSE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 124,
+    "occurrences_19.39161.4": 124
+  },
+  {
+    "op": 67,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 68,
+    "mnem": "JMP_IF_NULLISH",
+    "nb": 2,
+    "kind": "jcc",
+    "fields": [
+      [
+        2,
+        "be",
+        24154
+      ]
+    ],
+    "occurrences_20.3155.1": 71,
+    "occurrences_19.39161.4": 71
+  },
+  {
+    "op": 69,
+    "mnem": "MAKE_CLOSURE",
+    "nb": 3,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "le",
+        26
+      ],
+      [
+        1,
+        "le",
+        26
+      ]
+    ],
+    "occurrences_20.3155.1": 679,
+    "occurrences_19.39161.4": 679
+  },
+  {
+    "op": 70,
+    "mnem": "MUL",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 7,
+    "occurrences_19.39161.4": 7
+  },
+  {
+    "op": 71,
+    "mnem": "JMP_IF_FALSE",
+    "nb": 2,
+    "kind": "jcc",
+    "fields": [
+      [
+        2,
+        "be",
+        31514
+      ]
+    ],
+    "occurrences_20.3155.1": 170,
+    "occurrences_19.39161.4": 170
+  },
+  {
+    "op": 72,
+    "mnem": "TO_STR",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 152,
+    "occurrences_19.39161.4": 152
+  },
+  {
+    "op": 73,
+    "mnem": "DUP2",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 1,
+    "occurrences_19.39161.4": 1
+  },
+  {
+    "op": 74,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 75,
+    "mnem": "RETURN",
+    "nb": 0,
+    "kind": "ret",
+    "fields": [],
+    "occurrences_20.3155.1": 345,
+    "occurrences_19.39161.4": 345
+  },
+  {
+    "op": 76,
+    "mnem": "LT",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 29,
+    "occurrences_19.39161.4": 29
+  },
+  {
+    "op": 77,
+    "mnem": "GE",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 2,
+    "occurrences_19.39161.4": 2
+  },
+  {
+    "op": 78,
+    "mnem": "BUILD_ARRAY",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        127
+      ]
+    ],
+    "occurrences_20.3155.1": 41,
+    "occurrences_19.39161.4": 41
+  },
+  {
+    "op": 79,
+    "mnem": "SET_TRY",
+    "nb": 2,
+    "kind": "try",
+    "fields": [
+      [
+        2,
+        "be",
+        51561
+      ]
+    ],
+    "occurrences_20.3155.1": 21,
+    "occurrences_19.39161.4": 21
+  },
+  {
+    "op": 80,
+    "mnem": "BOR",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 2,
+    "occurrences_19.39161.4": 2
+  },
+  {
+    "op": 81,
+    "mnem": "SWAP",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 1,
+    "occurrences_19.39161.4": 1
+  },
+  {
+    "op": 82,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 83,
+    "mnem": "RETURN",
+    "nb": 0,
+    "kind": "ret",
+    "fields": [],
+    "occurrences_20.3155.1": 342,
+    "occurrences_19.39161.4": 342
+  },
+  {
+    "op": 84,
+    "mnem": "PUSH_I16",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "be",
+        57732
+      ]
+    ],
+    "occurrences_20.3155.1": 820,
+    "occurrences_19.39161.4": 808
+  },
+  {
+    "op": 85,
+    "mnem": "SET_LOCAL",
+    "nb": 1,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        114
+      ]
+    ],
+    "occurrences_20.3155.1": 274,
+    "occurrences_19.39161.4": 274
+  },
+  {
+    "op": 86,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 87,
+    "mnem": "NEW",
+    "nb": 1,
+    "kind": "call",
+    "fields": [
+      [
+        1,
+        "le",
+        243
+      ]
+    ],
+    "occurrences_20.3155.1": 8,
+    "occurrences_19.39161.4": 8
+  },
+  {
+    "op": 88,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 89,
+    "mnem": "IN",
+    "nb": 0,
+    "kind": "next",
+    "fields": [],
+    "occurrences_20.3155.1": 1,
+    "occurrences_19.39161.4": 1
+  },
+  {
+    "op": 90,
+    "mnem": "CALL_METHOD",
+    "nb": 3,
+    "kind": "call",
+    "fields": [
+      [
+        2,
+        "be",
+        19551
+      ],
+      [
+        1,
+        "le",
+        95
+      ]
+    ],
+    "occurrences_20.3155.1": 481,
+    "occurrences_19.39161.4": 481
+  },
+  {
+    "op": 91,
+    "mnem": "ENV_ALLOC_91",
+    "nb": 3,
+    "kind": "next",
+    "fields": [
+      [
+        1,
+        "le",
+        65
+      ],
+      [
+        1,
+        "le",
+        65
+      ],
+      [
+        1,
+        "le",
+        65
+      ]
+    ],
+    "occurrences_20.3155.1": 33,
+    "occurrences_19.39161.4": 33
+  },
+  {
+    "op": 92,
+    "mnem": "INVALID",
+    "nb": 0,
+    "kind": "trap",
+    "fields": [],
+    "occurrences_20.3155.1": 0,
+    "occurrences_19.39161.4": 0
+  },
+  {
+    "op": 93,
+    "mnem": "SET_GLOBAL",
+    "nb": 2,
+    "kind": "next",
+    "fields": [
+      [
+        2,
+        "le",
+        16548
+      ]
+    ],
+    "occurrences_20.3155.1": 338,
+    "occurrences_19.39161.4": 338
+  },
+  {
+    "op": 94,
+    "mnem": "THROW",
+    "nb": 0,
+    "kind": "throw",
+    "fields": [],
+    "occurrences_20.3155.1": 12,
+    "occurrences_19.39161.4": 12
+  }
+]

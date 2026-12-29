@@ -1,0 +1,12 @@
+/inputs/
+/work/
+__pycache__/
+*.pyc
+*.bin
+*.wasm
+*.wat
+*.node
+*.log
+*.hex
+.env*
+/deobfuscated.js

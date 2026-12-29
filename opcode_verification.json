@@ -1,0 +1,876 @@
+{
+ "entries": 96,
+ "default_label": 5,
+ "invalid_ops_from_br_table": [
+  5,
+  13,
+  18,
+  24,
+  34,
+  35,
+  40,
+  43,
+  46,
+  47,
+  53,
+  67,
+  74,
+  82,
+  86,
+  88,
+  92
+ ],
+ "invalid_ops_matching_spec": true,
+ "opcodes": [
+  {
+   "op": 0,
+   "mnem": "BAND",
+   "handler_label": 39,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 1,
+   "mnem": "TO_ARRAY",
+   "handler_label": 51,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 2,
+   "mnem": "INDEX_GET",
+   "handler_label": 45,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 3,
+   "mnem": "GT",
+   "handler_label": 44,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 4,
+   "mnem": "INDEX_SET",
+   "handler_label": 24,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 6,
+   "mnem": "POP",
+   "handler_label": 34,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 7,
+   "mnem": "SHR",
+   "handler_label": 75,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 8,
+   "mnem": "CALL",
+   "handler_label": 7,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    118
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 9,
+   "mnem": "TYPEOF",
+   "handler_label": 52,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 10,
+   "mnem": "PUSH_STR",
+   "handler_label": 23,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    10614
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 11,
+   "mnem": "GET_GLOBAL",
+   "handler_label": 69,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    59691
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 12,
+   "mnem": "PUSH_STR",
+   "handler_label": 18,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    44729
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 14,
+   "mnem": "PUSH_FALSE",
+   "handler_label": 46,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 15,
+   "mnem": "SPREAD_OBJ",
+   "handler_label": 57,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 16,
+   "mnem": "EQ",
+   "handler_label": 25,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 17,
+   "mnem": "PUSH_FUNC",
+   "handler_label": 8,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    215
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 19,
+   "mnem": "JMP_IF_NOT_UNDEF",
+   "handler_label": 58,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    57666
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 20,
+   "mnem": "BUILD_ARRAY",
+   "handler_label": 9,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    215
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 21,
+   "mnem": "TO_NUM",
+   "handler_label": 77,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 22,
+   "mnem": "ENV_ALLOC_22",
+   "handler_label": 82,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    213
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 23,
+   "mnem": "MUL",
+   "handler_label": 61,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 25,
+   "mnem": "CALL",
+   "handler_label": 32,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    48
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 26,
+   "mnem": "FOR_ITER",
+   "handler_label": 31,
+   "nb": 4,
+   "load8u": 4,
+   "salts": [
+    14,
+    9230
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 27,
+   "mnem": "LE",
+   "handler_label": 10,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 28,
+   "mnem": "NEW",
+   "handler_label": 67,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    218
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 29,
+   "mnem": "JMP",
+   "handler_label": 70,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    43295
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 30,
+   "mnem": "NEG",
+   "handler_label": 49,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 31,
+   "mnem": "PUSH_NULL",
+   "handler_label": 74,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 32,
+   "mnem": "MOD",
+   "handler_label": 26,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 33,
+   "mnem": "ARRAY_PUSH",
+   "handler_label": 40,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 36,
+   "mnem": "NEW_ARRAY_EMPTY",
+   "handler_label": 80,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    118
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 37,
+   "mnem": "UPVALUE_SET",
+   "handler_label": 54,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    141
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 38,
+   "mnem": "PUSH_NULL",
+   "handler_label": 62,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 39,
+   "mnem": "DUP2",
+   "handler_label": 68,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 41,
+   "mnem": "PUSH_UNDEF",
+   "handler_label": 50,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 42,
+   "mnem": "SWAP",
+   "handler_label": 83,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 44,
+   "mnem": "PUSH_TRUE",
+   "handler_label": 41,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 45,
+   "mnem": "CALL_BUILTIN",
+   "handler_label": 73,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    183
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 48,
+   "mnem": "UPVALUE_GET",
+   "handler_label": 27,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    126
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 49,
+   "mnem": "NOT",
+   "handler_label": 22,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 50,
+   "mnem": "ARRAY_SPREAD_PUSH",
+   "handler_label": 16,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 51,
+   "mnem": "ADD",
+   "handler_label": 56,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 52,
+   "mnem": "SUB",
+   "handler_label": 35,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 54,
+   "mnem": "GET_LOCAL",
+   "handler_label": 19,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    142
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 55,
+   "mnem": "USHR",
+   "handler_label": 53,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 56,
+   "mnem": "GE",
+   "handler_label": 17,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 57,
+   "mnem": "PUSH_I16",
+   "handler_label": 81,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    5031
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 58,
+   "mnem": "SET_INDEX_KEY",
+   "handler_label": 20,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 59,
+   "mnem": "PUSH_F64",
+   "handler_label": 29,
+   "nb": 8,
+   "load8u": 1,
+   "salts": [
+    213
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 60,
+   "mnem": "GET_PROP",
+   "handler_label": 21,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    43261
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 61,
+   "mnem": "DIV",
+   "handler_label": 48,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 62,
+   "mnem": "SET_PROP",
+   "handler_label": 64,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    58296
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 63,
+   "mnem": "JMP_IF_TRUE",
+   "handler_label": 6,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    53731
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 64,
+   "mnem": "DUP",
+   "handler_label": 37,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 65,
+   "mnem": "BXOR",
+   "handler_label": 13,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 66,
+   "mnem": "PUSH_FALSE",
+   "handler_label": 42,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 68,
+   "mnem": "JMP_IF_NULLISH",
+   "handler_label": 47,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    24154
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 69,
+   "mnem": "MAKE_CLOSURE",
+   "handler_label": 55,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    26
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 70,
+   "mnem": "MUL",
+   "handler_label": 72,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 71,
+   "mnem": "JMP_IF_FALSE",
+   "handler_label": 12,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    31514
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 72,
+   "mnem": "TO_STR",
+   "handler_label": 66,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 73,
+   "mnem": "DUP2",
+   "handler_label": 79,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 75,
+   "mnem": "RETURN",
+   "handler_label": 71,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 76,
+   "mnem": "LT",
+   "handler_label": 38,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 77,
+   "mnem": "GE",
+   "handler_label": 76,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 78,
+   "mnem": "BUILD_ARRAY",
+   "handler_label": 60,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    127
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 79,
+   "mnem": "SET_TRY",
+   "handler_label": 11,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    51561
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 80,
+   "mnem": "BOR",
+   "handler_label": 36,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 81,
+   "mnem": "SWAP",
+   "handler_label": 59,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 83,
+   "mnem": "RETURN",
+   "handler_label": 63,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 84,
+   "mnem": "PUSH_I16",
+   "handler_label": 65,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    57732
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 85,
+   "mnem": "SET_LOCAL",
+   "handler_label": 14,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    114
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 87,
+   "mnem": "NEW",
+   "handler_label": 15,
+   "nb": 1,
+   "load8u": 1,
+   "salts": [
+    243
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 89,
+   "mnem": "IN",
+   "handler_label": 43,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 90,
+   "mnem": "CALL_METHOD",
+   "handler_label": 33,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    95,
+    19551
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 91,
+   "mnem": "ENV_ALLOC_91",
+   "handler_label": 78,
+   "nb": 3,
+   "load8u": 3,
+   "salts": [
+    65
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 93,
+   "mnem": "SET_GLOBAL",
+   "handler_label": 30,
+   "nb": 2,
+   "load8u": 2,
+   "salts": [
+    16548
+   ],
+   "missing_salts": [],
+   "verified": true
+  },
+  {
+   "op": 94,
+   "mnem": "THROW",
+   "handler_label": 28,
+   "nb": 0,
+   "load8u": 0,
+   "salts": [],
+   "missing_salts": [],
+   "verified": true
+  }
+ ],
+ "verified_count": 78,
+ "mismatches": []
+}

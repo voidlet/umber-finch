@@ -1,0 +1,30 @@
+action_id	name	host_handler_present	host_handler_behavior	wasm_callers	wasm_side_role	notes
+38	X_KEYS	yes	wrapped: O(Object.keys(w(A))) -> wasm array in OUT	func25	keys enumeration for non-wasm-object values	O() allocates receive(ARRAY,len) and stores T_OBJECT in OUT
+39	X_BYTES	yes	wrapped: new Uint8Array(w(A)) -> receive(BYTES,len), copy at obj+28, OUT=T_OBJECT	func3, func84	convert host subtype H_BYTES (or list) to wasm bytes object	func3 picks 39 when T_HOST subtype==3 else 51 (X_LIST)
+40	X_LOOSE	yes	wrapped: w(A)==w(B) -> bool in OUT	func101 (via func59)	loose equality fallback for non-wasm objects	identity special-cases handled in func101 before calling host
+41	X_IN	yes	wrapped: w(A) in w(B) -> bool in OUT	func87 (via func59)	'key in object' for host objects	func87 adds string-key fallback via func26
+42	X_GET_B	yes	wrapped: mO(w(A),w(B)) -> OUT	func41 (via func114)	property get variant B (key descriptor bit3 clear)	host handler identical to X_GET
+43	X_POW	yes	wrapped: w(A)**w(B) -> OUT	func43 (via func59)	exponentiation slow path	func43 fast-paths integer exponent 0..999
+44	X_NULL	yes	throws TypeError()	func41, func51	null/undefined base or key path (always throws)	func41/51 select 44 when operand is T_UNDEFINED/T_NULL special value
+45	X_NEW	NO	(no entry in M; N.get(45) undefined -> TypeError caught -> OUT error, status 1)	func34 (via func103)	construct with non-wasm (host) constructor	MISSING HOST HANDLER; reachable only if opcode NEW targets non-kind5 callee (f70 bridgeVmPromiseToHost new host Promise g33); not hit in probes
+46	X_MOD	yes	wrapped: w(A)%w(B) -> OUT	func52, func53 (via func59)	modulo slow/float path	func52 fast-paths positive safe integers
+47	X_METHOD	yes	wrapped j: Reflect.apply(mO(w(A),w(B)), w(A), D(raw1,raw2)) -> OUT	func51 (via func95->func103)	method call on host object (variant A when raw flags bit0 set)	host handler identical to X_METHOD_B
+48	X_WRAP	yes	wrapped: creates JS function staging this/args to STAGE and calling k(raw1, min(argc,8))	func18 (via func54)	wrap wasm function object (kind5) into host callable	T_HOST|H_FUNCTION; max 8 staged args at STAGE+8
+49	X_STRING	yes	wrapped: String(w(A)) -> OUT	func96 (via func110)	ToString slow path	for non-int numbers and objects
+50	X_BIND	yes	non-wrapped: p[A.low32]=B.high32; f[A.low32]=B.low32	func18 (via func54)	bind host ref index to wasm object representation	used for kinds 5/6/8 after W/R/T-object conversion
+51	X_LIST	yes	non-wrapped: O([...w(A)]) -> wasm array in OUT	func3, func50 (via func110)	spread/iterate host object into wasm array	throws TypeError if not iterable
+52	X_CALL	yes	wrapped: Reflect.apply(w(A),w(B),D(raw1,raw2)) -> OUT	func8 (via func95->func103)	call host-side callable with thisArg	fixed raw args are argsPtr/argc
+53	X_NUMBER	yes	wrapped: Number(w(A)) -> OUT	func7 (via func110)	ToNumber for T_STRING/T_LONG/T_HOST	func7 fast-paths numeric strings
+54	X_COPY	yes	wrapped: _.slice(raw1, raw1+raw2) -> host Uint8Array OUT	func94 (via func54)	materialize wasm bytes object (kind1) as host bytes copy	A slot also set to source object by caller
+55	X_TEXT	yes	non-wrapped: intern long string (A.low32 host-ref) -> wasm T_STRING in OUT	func82 (via func110)	convert T_LONG host string (>2048 chars) into T_STRING	limit 65536 chars (RangeError)
+56	X_GET	yes	wrapped: mO(w(A),w(B)) -> OUT	func41 (via func114), func60 (via func59)	property get variant A (key descriptor bit3 set); also bytes length/property get(note func60 calls 56 for kind1)	host handler identical to X_GET_B
+57	X_OBJECT	yes	wrapped: returns new {} -> T_HOST|H_OBJECT in OUT	func94 (via func54)	create host object wrapper when converting non-array wasm object	paired with X_SET for Error.message
+58	X_FULL	yes	throws Error with .code='memory'	func139 (via func119)	memory/allocation failure signal (receive>8MiB, GC/OOM paths)	func139 then loads OUT and calls func10 (raise)
+59	X_TRY	yes	non-wrapped: y.attempt(raw1,raw2) (reenter export q); returns 0	func86 (export vl/enter), func141 (via func119)	exception-boundary reentry from host into wasm	used by enter trampoline and error-handling loop
+60	X_GLOBAL	yes	wrapped: allow-list hO lookup; optional flag; ReferenceError if missing	func126 (via func59)	global name lookup	allowed: String Number Math Object Reflect Array Promise Uint8Array queueMicrotask
+61	X_DELETE	NO	(no entry in M; N.get(61) undefined -> TypeError -> status 1)	func124 (via func59)	delete property on non-wasm (host) object	MISSING HOST HANDLER; wasm func124 has 0 callers/not exported/not in elem table -> dead code (also in 19.39161.4 per agent-6 note #123); inner-VM has no DELETE opcode
+62	X_SET	yes	non-wrapped: only Error.message assignable; e.message=String(w(C)); else TypeError	func94, func133 (via func85)	property assignment; host only accepts Error.message	third operand in C=672; used for Error wrapper and object literal coercion
+63	X_INSTANCE	NO	(no entry in M; N.get(63) undefined -> TypeError -> status 1)	func116 (via func59)	'instanceof' involving host object	MISSING HOST HANDLER; wasm func116 has 0 callers/not exported/not in elem table -> dead code (also in 19.39161.4 per agent-6 note #123); inner-VM has no INSTANCEOF opcode
+64	X_METHOD_B	yes	wrapped j (same as X_METHOD)	func51 (via func95->func103)	method call variant B (raw flags bit0 clear)	host handler identical to X_METHOD
+65	X_BACK	yes	non-wrapped: _.set(w(A), raw1)	func103 (via func54)	copy host Uint8Array argument back into wasm linear memory	used for in/out bytes arguments after variable-arg host action; raw1=buffer offset
+66	X_ARRAY	yes	wrapped: returns new [] -> T_HOST|H_ARRAY in OUT	func94 (via func54)	create host array wrapper when converting wasm array object	paired with X_SET in func94

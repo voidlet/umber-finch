@@ -1,0 +1,186 @@
+field_id	reconstructed_names_or_description
+0171a521	mdmEnrolled
+01db86ab	uniqueChipIdHash
+02f7efb5	appUserDataAgeHours
+054a4e62	sqmIdHash
+05b20732	processFlagBit2; debuggerOrProcessFlag
+06376ba9	securityProviderHealth
+07216db7	memoryMb
+0738869a	windowsInstallationKind
+08b4de53	waveOutDeviceCount
+0ac409d4	diskModel; hardwareModelString
+0b9559ed	preferredLanguages
+0bdefda7	developerToolsFlags
+0e5e2770	wtsClientProtocol
+0f62b19b	probeYInt
+0f8c09dc	fileRecordCount
+0ffc4a72	suspiciousEnvironmentCategories
+1143c762	ntQueryInfo103Offset4
+11bd1fcb	cloneTagPresent
+13b1c991	hoursSinceBuildCommit
+14a842bb	biosReleaseDate
+176f9a08	vmServiceKeysPresent
+17e684f0	secureBootEnabled
+1d7b5c00	defenderServiceState
+1e336a91	keptIdStatus
+1fd57406	appPackageName
+1fdf89e7	systemVendor
+20e1e207	ntQueryInfo165Bit0
+219d71ca	hasFlaggedDisplay
+22972ea1	processKind
+256358e3	hardwareConfigLineCount
+275f79c4	displayResolutionList
+28ffb772	systemIdHash
+2a73b002	firstMatchingFileRecordAgeHours
+2adc2418	kernelDebuggerEnabled
+2b047ce9	appHasQuarantineXattr
+2b7b59d6	microcodeRevision
+2c12cf90	homeDirectoryAgeHours
+2c4ff32f	diskSerialHash
+2d647c9f	biometricAuthAvailable; probeOFirstByteZero
+300d5d89	fontsIdHash
+31833f7b	tenantIdHash
+31e20a92	isRosettaTranslated; isTranslatedArchitecture
+3300b14a	kernelLockdownMode
+344b78d4	convertibleSlateMode
+385a8c30	architectureFromCpuid (inferred)
+3c0563cc	privacyPermissions
+3d98f06c	fontCount
+47bb2f76	displayModes
+4c296129	cpuBrandNormalized
+4c7189cd	biosVendor
+4cb07c43	integrityPolicyState
+4dfb6ab7	deviceCheckSupported
+5237b699	keptIdHash
+52898117	platformTypeFieldA
+52a900a7	physicalMemoryMb
+54a1133e	nvidiaGpuIdHash
+54c9f9a2	timezone
+560e9e1c	powerPlatformRole
+567aff19	hwModel
+589cae71	aadJoinType
+5964e910	installLanguage
+596cae42	electronChromeVersions
+5971dbec	hypervisorSupported
+5bcd5499	containerRuntime
+5c7fe50c	mouseDownOriginCounts
+5d54908e	interfaceAddressRanges
+5e833d80	interfaceKinds
+5edf4fd3	hardwareVideoDecoders
+5eedfc72	sessionType
+60759462	cloudConfigFlags
+62f1c5de	screenIsLocked
+632aa6de	powerCapabilities
+639c0510	osProductVersion; osVersion
+63d7a360	sipConfig
+65ae4620	cpuFamily
+65f85c4d	idleTimeBucket
+66be07c5	isVirtualMachineGuest
+68a9fb7f	isUefiFirmware
+68e8ee73	setupKeyLineCount
+6b215adc	mainBundleStartMs
+6bb10416	macIdsHash
+7011024a	videoDriverVersion
+7025b667	timerFrequency
+703e0296	machineIdHash
+708b142c	userProfileLineCount
+70bad6a0	accountNameCategory
+71c9a5ba	mlbSerialHash; boardIdHash
+7491f9e8	kernelTaintedFlags
+7549f011	desktopEnvironment
+76fcdd76	securityAssessmentUiStatus
+779f68f5	ntQueryInfo201And196
+7b00de5c	trustedRootCertCount; probeRInt
+7d30fa20	regionInfo
+7de68095	logicalCpuCount
+7ea8b77a	notOnConsole; notOnPhysicalConsole
+7ed5d8bf	osVersionFromPlist; osVersionString
+7fcff9e8	osEdition
+80763f2d	sharedPcFlags
+84f7f00b	timezoneAutoUpdateDisabled
+85c2b3a4	keychainBackend
+85f41fd3	routerIdHash (discarded assignment in reconstruction)
+8683b9d0	deviceCheckArray (host supplied; absent Windows)
+87abcbca	edidFragments
+8a2bba4f	gpuAccelerationDisabledFlag
+8bf3ef1c	bluetoothEnumKeyPresent
+8e391068	descriptorBValueSeconds (uncertain)
+8fa6928a	hostsFileDomainCategories
+8fea3b41	tlsAnomalyFlag
+90eaa483	boardId
+9137d05d	batteryExternalConnected; onBatteryPower
+92af5a68	smbiosBiosCharacteristicBit4
+932830b3	hoursSinceFirstSetup; hoursSinceOsInstall
+94c9b68e	secureBootStateFlags
+9717e2b2	tpmEkIdHash
+987d948a	hypervisorVendorSignature
+99a80c5c	developerModeEnabled
+99b70ae5	hasInterfaceWithMismatchedMac
+9b13ec55	networkInterfaceCount
+9bcfb38e	localeFallback
+9ed07b09	bootOptionFlagClasses
+a0a6a84b	bootIdRegistryValue
+a1ed83e5	userDataPathAnomaly
+a329dc94	chipIdPresent
+a3a62e3e	kmsActivatorHostClass
+a41716b4	descriptorJValue (uncertain)
+a449553d	hasBootArgs
+a5bf6a7c	batterySerialHash
+a5e0a44f	signatureAgeHours
+a776b75d	cdHashOrNone
+ac03ec89	volumeIdHash
+aeeb59e7	licenseDataFragment
+aff095de	monitorIdHash
+b0b3de8d	dnsServerCategories
+b1f9b890	displayConnectorKinds
+b2b07fcd	timeServiceSource
+b2b7db89	hasMsdmFirmwareTable
+b77bc7b5	appBundleLocation; appInstallKind
+b7bce29e	autoLoginUserConfigured
+b82b010d	macVendorCategories
+b8e471cf	appVersion
+baa0854c	localePrimary
+baaacdcb	batteryCapacities
+bb50e5a3	linuxOsRelease
+beab5e80	biosVendorVersion
+c03bc5fb	platformTypeFieldB
+c0c40f2d	activeTokenGroupClasses
+c5e65da8	hyperVFeatureBit
+c8437475	vdiServiceKeysPresent
+ca48d4d6	uptimeMinutes
+cc47b9ac	proxyAddressKind
+cd4181e3	chassisType
+d0c98dcf	hookLibraryMatches
+d1da266b	dataVolumeEncrypted
+d41c150b	diskInterconnect
+d4d39952	tpmSrkIdHash
+d5ed5809	startupFlag
+da45651c	batteryInstalled; batteryPresent
+db62b1bb	codeSigningFlagsNonZero
+de6219b6	userIdHash
+e037bc28	activationResetCount
+e1187106	hostNameCategory
+e1367d21	serialIdHash
+e18e6625	systemIdSource
+e37e64ab	isOemProductId
+e498bca9	bootIdHash
+e895e027	isRootUid; isElevatedUser
+e9a9114d	processFlagCategories
+ec32c31b	sharingServicesEnabled
+ec9a049b	domainJoined
+ed1a7db2	systemFirmwareVersion
+ed2379c8	wineDetected
+f4313b5a	windowsInsiderBranchPresent
+f6c061a4	slGenuineStatus
+f74b125b	acpiTableSignatures
+f81067fd	batteryCycleCount
+f8bec57a	gpuIdentifiers; gpuIds
+f9fca09c	smbiosIdHash
+fa65fe59	profileIdHash
+fa8592e5	installedToolCategories
+fbf37e73	macLaunchDaemonCategories
+fc150904	cpuCoreCounts
+fc9abe1d	inputEventCounts
+fd20a411	tpmDeviceInfoWord; tpmInfoValue
+fdcac51e	listeningPortCategories
+ffe9b2cd	findMyMacEnabled
